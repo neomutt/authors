@@ -6,7 +6,9 @@ neomutt,123055883+rayfordshire@users.noreply.github.com,rayfordshire,secondary,r
 neomutt,125726770+leonphilman@users.noreply.github.com,leonphilman,preferred,Leon Philman,125726770+leonphilman@users.noreply.github.com
 neomutt,125726770+leonphilman@users.noreply.github.com,leonphilman,secondary,leonphilman,125726770+leonphilman@users.noreply.github.com
 neomutt,18015852+libBletchley@users.noreply.github.com,NONE,preferred,Bletchley Park,18015852+libBletchley@users.noreply.github.com
+neomutt,234393000+marco8154@users.noreply.github.com,marco8154,preferred,marco8154,234393000+marco8154@users.noreply.github.com
 neomutt,25959223+x3nb63@users.noreply.github.com,x3nb63,preferred,x3nb63,25959223+x3nb63@users.noreply.github.com
+neomutt,2860704+toddagibson@users.noreply.github.com,toddagibson,preferred,Todd A. Gibson,2860704+toddagibson@users.noreply.github.com
 neomutt,2gbleh@gmail.com,googlebleh,preferred,Colin Wee,2gbleh@gmail.com
 neomutt,30379873+carlocab@users.noreply.github.com,carlocab,preferred,Carlo Cabrera,30379873+carlocab@users.noreply.github.com
 neomutt,44787359+AdamKorcz@users.noreply.github.com,adamkorcz,preferred,Adam Korcz,44787359+AdamKorcz@users.noreply.github.com
@@ -29,7 +31,16 @@ neomutt,aerlanger@owlcti.com,cinder88,preferred,cinder88,aerlanger@owlcti.com
 neomutt,aerlanger@owlcti.com,cinder88,secondary,ate,aerlanger@owlcti.com
 neomutt,ahmed@gabri.me,ahmedelgabri,preferred,Ahmed El Gabri,ahmed@gabri.me
 neomutt,ahmed@gabri.me,ahmedelgabri,secondary,Ahmed El Gabri,ahmed+github@gabri.me
+neomutt,ai@ai.com,NONE,preferred,AI,ai@ai.com
+neomutt,ai@ai.com,NONE,secondary,Amp,amp@ampcode.com
+neomutt,ai@ai.com,NONE,secondary,dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com
+neomutt,ai@ai.com,NONE,secondary,Copilot,223556219+Copilot@users.noreply.github.com
+neomutt,ai@ai.com,NONE,secondary,Claude Opus 4.6 (1M context),noreply@anthropic.com
+neomutt,ai@ai.com,NONE,secondary,Claude Opus 5.5,noreply@anthropic.com
+neomutt,ai@ai.com,NONE,secondary,Claude Sonnet 5,noreply@anthropic.com
 neomutt,AladW@users.noreply.github.com,aladw,preferred,Alad Wenter,AladW@users.noreply.github.com
+neomutt,alepacheco99@gmail.com,alepacheco,preferred,Alejandro Pacheco,alepacheco99@gmail.com
+neomutt,alepacheco99@gmail.com,alepacheco,secondary,Alejandro,alepacheco99@gmail.com
 neomutt,alex@alexpearce.me,alexpearce,preferred,Alex Pearce,alex@alexpearce.me
 neomutt,alkim@alkim.org,alkim0,preferred,Albert Kim,alkim@alkim.org
 neomutt,alvherre@alvh.no-ip.org,alvherre,preferred,Alvaro Herrera,alvherre@alvh.no-ip.org
@@ -43,7 +54,9 @@ neomutt,andrelcmoreira@disroot.org,carvalhudo,secondary,André L. C. Moreira,and
 neomutt,andres@anarazel.de,anarazel,preferred,Andres Freund,andres@anarazel.de
 neomutt,antonio@dyne.org,aradici,preferred,Antonio Radici,antonio@dyne.org
 neomutt,antonio@dyne.org,aradici,secondary,Unknown,antonio@dyne.org
+neomutt,arpitchakladar+git@gmail.com,NONE,preferred,Arpit Chakladar,arpitchakladar+git@gmail.com
 neomutt,artafinde@gmail.com,inglor,preferred,Leonidas Spyropoulos,artafinde@gmail.com
+neomutt,arthur.chan@adalogics.com,arthurscchan,preferred,Arthur Chan,arthur.chan@adalogics.com
 neomutt,as@as-home.fr,igit,preferred,Alexandre Simon,as@as-home.fr
 neomutt,as@as-home.fr,igit,secondary,Alexandre SIMON,as@as-home.fr
 neomutt,ashish.panigrahi@protonmail.com,paniash,preferred,Ashish Panigrahi,ashish.panigrahi@protonmail.com
@@ -56,9 +69,12 @@ neomutt,bbenne10@gmail.com,bbenne10,preferred,Bryan Bennett,bbenne10@gmail.com
 neomutt,becue@crans.org,p-eb,preferred,Pierre-Elliott Bécue,becue@crans.org
 neomutt,becue@crans.org,p-eb,secondary,Pierre-Elliott Bécue,P-EB@users.noreply.github.com
 neomutt,bholman.devel@gmail.com,holmanb,preferred,Brett Holman,bholman.devel@gmail.com
+neomutt,bjarniig@simnet.is,gagnaguru,preferred,Bjarni Þór Gíslason,bjarniig@simnet.is
+neomutt,bjarniig@simnet.is,gagnaguru,secondary,Bjarni Ingi Gislason,bjarniig@simnet.is
 neomutt,bjorn.ketelaars@hydroxide.nl,bket,preferred,Björn Ketelaars,bjorn.ketelaars@hydroxide.nl
 neomutt,brendan.mclean@gmail.com,bmclean2,preferred,Brendan McLean,brendan.mclean@gmail.com
 neomutt,brendan.mclean@gmail.com,bmclean2,secondary,bmclean2,brendan.mclean@posteo.net
+neomutt,briansalehi@proton.me,briansalehi,preferred,Brian Salehi,briansalehi@proton.me
 neomutt,bvh@scriptor.pro,scriptor-pro,preferred,Baudouin Van Humbeck,bvh@scriptor.pro
 neomutt,bwiedemann@suse.de,bmwiedemann,preferred,Bernhard M. Wiedemann,bwiedemann@suse.de
 neomutt,CasperVector@gmail.com,caspervector,preferred,Casper Ti Vector,CasperVector@gmail.com
@@ -66,6 +82,7 @@ neomutt,CasperVector@gmail.com,caspervector,secondary,Casper Ti. Vector,CasperVe
 neomutt,cb@df7cb.de,df7cb,preferred,Christoph Berg,cb@df7cb.de
 neomutt,cbrownstein@liquidityllc.com,cbrownstein,preferred,Cody Brownstein,cbrownstein@liquidityllc.com
 neomutt,CE.Mohammad.Alsaleh@gmail.com,MoSal,preferred,Mohammad AlSaleh,CE.Mohammad.Alsaleh@gmail.com
+neomutt,chad.skeeters@gmail.com,cskeeters,preferred,Chad Skeeters,chad.skeeters@gmail.com
 neomutt,charlesmelara@riseup.net,charles2910,preferred,Carlos Henrique Lima Melara,charlesmelara@riseup.net
 neomutt,charlesmelara@riseup.net,charles2910,secondary,Carlos Henrique Lima Melara,34252251+charles2910@users.noreply.github.com
 neomutt,charlesmelara@riseup.net,charles2910,secondary,Carlos Henrique Lima Melara,charlesmelara@outlook.com
@@ -78,8 +95,12 @@ neomutt,chris@dejimata.com,shioyama,secondary,Chris Salzberg,csalzberg@degica.co
 neomutt,christos@margiolis.net,christosmarg,preferred,Christos Margiolis,christos@margiolis.net
 neomutt,christos@margiolis.net,christosmarg,secondary,Christos Margiolis,christos@christosmarg.xyz
 neomutt,chti.gdb@gmail.com,gaael,preferred,Gaël Dubois,chti.gdb@gmail.com
+neomutt,cjhandrew@gmail.com,chrisdebian,preferred,Chris Andrew,cjhandrew@gmail.com
+neomutt,cjhandrew@gmail.com,chrisdebian,secondary,chrisdebian,cjhandrew@gmail.com
+neomutt,cjhandrew@gmail.com,chrisdebian,secondary,chris_debian,cjhandrew@gmail.com
 neomutt,ckardaris@outlook.com,ckardaris,preferred,Charalampos Kardaris,ckardaris@outlook.com
 neomutt,ckhung@cyut.edu.tw,ckhung,preferred,Chao-Kuei Hung,ckhung@cyut.edu.tw
+neomutt,claes@norin.media,0xNorin,preferred,Claes Norin,claes@norin.media
 neomutt,clkamp@lkamp.de,clkamp,preferred,Christian Lütke-Stetzkamp,clkamp@lkamp.de
 neomutt,clkamp@lkamp.de,clkamp,secondary,Christian Luetke Stetzkamp,clkamp@lkamp.de
 neomutt,contact@ryper.org,rypervenche,preferred,Perry Thompson,contact@ryper.org
@@ -100,6 +121,7 @@ neomutt,dev@somini.xyz,somini,preferred,somini,dev@somini.xyz
 neomutt,dev@somini.xyz,somini,secondary,somini,somini29@yandex.com
 neomutt,dev@somini.xyz,somini,secondary,somini,somini@users.noreply.github.com
 neomutt,dharrigan@gmail.com,dharrigan,preferred,David Harrigan,dharrigan@gmail.com
+neomutt,dmitry.torokhov@gmail.com,dtor,preferred,Dmitry Torokhov,dmitry.torokhov@gmail.com
 neomutt,dng@disroot.org,dngray,preferred,Daniel Gray,dng@disroot.org
 neomutt,donohoe.shane@gmail.com,NONE,preferred,Shane Donohoe,donohoe.shane@gmail.com
 neomutt,donohoe.shane@gmail.com,NONE,secondary,sharktamer,sharktamer@users.noreply.github.com
@@ -121,6 +143,7 @@ neomutt,eli.winderickx@ap.be,winderickxeli,preferred,Eli Winderickx,eli.winderic
 neomutt,eli.winderickx@ap.be,winderickxeli,secondary,Winderickx Eli (p087068),eli.winderickx@ap.be
 neomutt,emir_sari@icloud.com,bitigchi,preferred,Emir Sari,emir_sari@icloud.com
 neomutt,epost@anotheragency.no,comradekingu,preferred,Allan Nordhøy,epost@anotheragency.no
+neomutt,ethanstoner08@gmail.com,ethanstoner,preferred,Ethan Stoner,ethanstoner08@gmail.com
 neomutt,f.a@31c0.net,floand,preferred,Floyd Anderson,f.a@31c0.net
 neomutt,fabrice@bellet.info,fbellet,preferred,Fabrice Bellet,fabrice@bellet.info
 neomutt,falsifian@falsifian.org,falsifian,preferred,James Cook,falsifian@falsifian.org
@@ -167,6 +190,8 @@ neomutt,hi@alyssa.is,alyssais,preferred,Alyssa Ross,hi@alyssa.is
 neomutt,homoelectromagneticus@protonmail.com,homoelectromagneticus,preferred,Ryan d'Huart,homoelectromagneticus@protonmail.com
 neomutt,hugo@barrera.io,whynothugo,preferred,Hugo Barrera,hugo@barrera.io
 neomutt,hugo@barrera.io,whynothugo,secondary,Hugo Osvaldo Barrera,hugo@barrera.io
+neomutt,i@guoyunhe.me,guoyunhe,preferred,Guo Yunhe,i@guoyunhe.me
+neomutt,iain1970@protonmail.com,NotAFlightRisk,preferred,Iain,iain1970@protonmail.com
 neomutt,igor47@moomers.org,igor47,preferred,Igor Serebryany,igor47@moomers.org
 neomutt,ihor@antonovs.family,ngortheone,preferred,Ihor Antonov,ihor@antonovs.family
 neomutt,info@daklose.de,NONE,preferred,Daniel Klose,info@daklose.de
@@ -196,8 +221,9 @@ neomutt,jelle@vdwaa.nl,jelly,preferred,Jelle van der Waa,jelle@vdwaa.nl
 neomutt,jeriko.one@gmx.us,jeriko-one,preferred,JerikoOne,jeriko.one@gmx.us
 neomutt,jlmuir@imca-cat.org,jlmuir,preferred,J Lewis Muir,jlmuir@imca-cat.org
 neomutt,jlmuir@imca-cat.org,jlmuir,secondary,J. Lewis Muir,jlmuir@imca-cat.org
-neomutt,jmestwa@gmail.com,jmestwa-coder,preferred,Javeed Khan,jmestwa@gmail.com
-neomutt,jmestwa@gmail.com,jmestwa-coder,secondary,jmestwa-coder,jmestwa@gmail.com
+neomutt,jmestwa@gmail.com,syedmohammednayyar,preferred,Syed Mohammed Nayyar,jmestwa@gmail.com
+neomutt,jmestwa@gmail.com,syedmohammednayyar,secondary,jmestwa-coder,jmestwa@gmail.com
+neomutt,jmichelsen4@gmail.com,jmichelsen,preferred,Jesse Michelsen,jmichelsen4@gmail.com
 neomutt,joeypabalinas@gmail.com,alyptik,preferred,Joey Pabalinas,joeypabalinas@gmail.com
 neomutt,johannes@frankenau.net,NONE,preferred,Johannes Frankenau,johannes@frankenau.net
 neomutt,john@charpa.org,john-at-charpa,preferred,John Wood,john@charpa.org
@@ -208,10 +234,13 @@ neomutt,jpoimboe@redhat.com,jpoimboe,preferred,Josh Poimboeuf,jpoimboe@redhat.co
 neomutt,justin.vasel@gmail.com,justinvasel,preferred,Justin Vasel,justin.vasel@gmail.com
 neomutt,jwilk@jwilk.net,jwilk,preferred,Jakub Wilk,jwilk@jwilk.net
 neomutt,jxlambda@pm.me,jxlambda,preferred,Juris Lambda,jxlambda@pm.me
+neomutt,github@kazlauskas.me,nagisa,preferred,Simonas Kazlauskas,github@kazlauskas.me
 neomutt,keithbowes@users.noreply.github.com,keithbowes,preferred,Keith Bowes,keithbowes@users.noreply.github.com
 neomutt,kevin@kdecherf.com,kdecherf,preferred,Kevin Decherf,kevin@kdecherf.com
 neomutt,kevin@paretje.be,paretje,preferred,Kevin Velghe,kevin@paretje.be
 neomutt,kilobyte@angband.pl,kilobyte,preferred,Adam Borowski,kilobyte@angband.pl
+neomutt,kirill@shutemov.name,kiryl,preferred,Kirill A. Shutemov,kirill@shutemov.name
+neomutt,kirill@shutemov.name,kiryl,secondary,Kiryl Shutsemau,kirill@shutemov.name
 neomutt,kmhzsem@gmx.com,dset0x,preferred,Dimitrios Semitsoglou-Tsiapos,kmhzsem@gmx.com
 neomutt,Konfekt@users.noreply.github.com,konfekt,preferred,Enno Nagel,Konfekt@users.noreply.github.com
 neomutt,Konfekt@users.noreply.github.com,konfekt,secondary,Enno,Konfekt@users.noreply.github.com
@@ -251,6 +280,8 @@ neomutt,mateus.etto@proton.me,yutsuten,preferred,Mateus Etto,mateus.etto@proton.
 neomutt,mateus.etto@gmail.com,yutsuten,secondary,Mateus Eto,mateus.etto@gmail.com
 neomutt,matthewhughes934@gmail.com,matthewhughes934,preferred,Matthew Hughes,matthewhughes934@gmail.com
 neomutt,matthias.gerstner@suse.de,mgerstner,preferred,Matthias Gerstner,matthias.gerstner@suse.de
+neomutt,MaxHearnden@users.noreply.github.com,MaxHearnden,preferred,Max Hearnden,MaxHearnden@users.noreply.github.com
+neomutt,MaxHearnden@users.noreply.github.com,MaxHearnden,secondary,MaxHearnden,MaxHearnden@users.noreply.github.com
 neomutt,mbazzinotti@gmail.com,NONE,preferred,Michael Bazzinotti,mbazzinotti@gmail.com
 neomutt,mbazzinotti@gmail.com,NONE,secondary,Michael J. Bazzinotti,mbazzinotti@gmail.com
 neomutt,mh.codebro@gmail.com,mhinz,preferred,Marco Hinz,mh.codebro@gmail.com
@@ -259,6 +290,7 @@ neomutt,mk@mcdim.xyz,michaeldim02,preferred,Michael Constantine Dimopoulos,mk@mc
 neomutt,mk@mcdim.xyz,michaeldim02,secondary,Michael Constantine Dimopoulos,31562759+MichaelDim02@users.noreply.github.com
 neomutt,mleitner@redhat.com,marceloleitner,preferred,Marcelo Ricardo Leitner,mleitner@redhat.com
 neomutt,mmokulus@gmail.com,mokulus,preferred,Mateusz Okulus,mmokulus@gmail.com
+neomutt,mmullins@mmlx.us,mokomull,preferred,Matt Mullins,mmullins@mmlx.us
 neomutt,mochidai@gmail.com,mochidai,preferred,Dai Mochinaga,mochidai@gmail.com
 neomutt,mochidai@gmail.com,mochidai,secondary,mochidai,mochidai@gmail.com
 neomutt,mpp302@gmail.com,0mp,preferred,Mateusz Piotrowski,mpp302@gmail.com
@@ -342,6 +374,7 @@ neomutt,rprimus@gmail.com,rprimus,preferred,R Primus,rprimus@gmail.com
 neomutt,rtlanceroad@gmail.com,NONE,preferred,Shi Lee,rtlanceroad@gmail.com
 neomutt,rtlanceroad@gmail.com,NONE,secondary,rtlanceroad,rtlanceroad@gmail.com
 neomutt,rubenllorente@startmail.com,NONE,preferred,Rubén Llorente,rubenllorente@startmail.com
+neomutt,rynux@disroot.org,Rynux42,preferred,Rynux,rynux@disroot.org
 neomutt,sassmann@kpanic.de,sassmann,preferred,Stefan Assmann,sassmann@kpanic.de
 neomutt,sassmann@kpanic.de,sassmann,secondary,sassmann,sassmann@users.noreply.github.com
 neomutt,sassmann@kpanic.de,sassmann,secondary,Stefan Assmann,sassmann@redhat.com
@@ -421,8 +454,13 @@ neomutt,wiz@netbsd.org,0-wiz-0,preferred,Thomas Klausner,wiz@netbsd.org
 neomutt,wiz@netbsd.org,0-wiz-0,secondary,Thomas Klausner,wiz@gatalith.at
 neomutt,wuzy01@qq.com,freed-wu,preferred,Freed-Wu,wuzy01@qq.com
 neomutt,wuzy01@qq.com,freed-wu,secondary,wzy,32936898+Freed-Wu@users.noreply.github.com
+neomutt,yangbai2026@gmail.com,ybai08,preferred,Yang Bai,yangbai2026@gmail.com
+neomutt,yangbai2026@gmail.com,ybai08,secondary,ybai08,271969568+ybai08@users.noreply.github.com
+neomutt,yegor.derevenets@gmail.com,yegord,preferred,yegord,yegor.derevenets@gmail.com
 neomutt,yoshiki89@gmail.com,eldeveloper,preferred,Yoshiki Vázquez Baeza,yoshiki89@gmail.com
 neomutt,yousef@yhakbar.com,yousefakbar,preferred,Yousef Akbar,yousef@yhakbar.com
+neomutt,yvonnelxxxx@gmail.com,yvonnelxxxx,preferred,Yvonne,yvonnelxxxx@gmail.com
+neomutt,yvonnelxxxx@gmail.com,yvonnelxxxx,secondary,Yvonne,133305064+yvonnelxxxx@users.noreply.github.com
 neomutt,zack@upsilon.cc,zacchiro,preferred,Stefano Zacchiroli,zack@upsilon.cc
 neomutt,zakharov.vv@gmail.com,z2v,preferred,Vladimir Zakharov,zakharov.vv@gmail.com
 neomutt,zl29ah@gmail.com,l29ah,preferred,Sergey Alirzaev,zl29ah@gmail.com
