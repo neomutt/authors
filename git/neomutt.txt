@@ -18,6 +18,8 @@ neomutt,59548320+ilyakurdyukov@users.noreply.github.com,ilyakurdyukov,preferred,
 neomutt,60977989+zakarouf@users.noreply.github.com,zakarouf,preferred,Zak D,60977989+zakarouf@users.noreply.github.com
 neomutt,65591041+darrel-glud@users.noreply.github.com,darrel-glud,preferred,Darrel Glud,65591041+darrel-glud@users.noreply.github.com
 neomutt,65591041+darrel-glud@users.noreply.github.com,darrel-glud,secondary,darrel-glud,65591041+darrel-glud@users.noreply.github.com
+neomutt,68489755+34823@users.noreply.github.com,34823,preferred,34823,68489755+34823@users.noreply.github.com
+neomutt,76900388+luoyeye001@users.noreply.github.com,luoyeye001,preferred,桃玖,76900388+luoyeye001@users.noreply.github.com
 neomutt,a3nm@a3nm.net,a3nm,preferred,Antoine Amarilli,a3nm@a3nm.net
 neomutt,ab@andreberger.eu,hvkls,preferred,André Berger,ab@andreberger.eu
 neomutt,ab@andreberger.eu,hvkls,secondary,ab,Andre Berger andre.berger@web.de
@@ -52,6 +54,8 @@ neomutt,andreas@rammhold.de,andir,preferred,Andreas Rammhold,andreas@rammhold.de
 neomutt,andrelcmoreira@disroot.org,carvalhudo,preferred,André L C Moreira,andrelcmoreira@disroot.org
 neomutt,andrelcmoreira@disroot.org,carvalhudo,secondary,André L. C. Moreira,andrelcmoreira@disroot.org
 neomutt,andres@anarazel.de,anarazel,preferred,Andres Freund,andres@anarazel.de
+neomutt,anshuldesai@outlook.com,anshuldesai,preferred,Anshul Desai,anshuldesai@outlook.com
+neomutt,anshuldesai@outlook.com,anshuldesai,secondary,AnshulDesai,anshuldesai@outlook.com
 neomutt,antonio@dyne.org,aradici,preferred,Antonio Radici,antonio@dyne.org
 neomutt,antonio@dyne.org,aradici,secondary,Unknown,antonio@dyne.org
 neomutt,arpitchakladar+git@gmail.com,NONE,preferred,Arpit Chakladar,arpitchakladar+git@gmail.com
@@ -163,6 +167,7 @@ neomutt,funsafemath@proton.me,funsafemath,preferred,funsafemath,funsafemath@prot
 neomutt,gahr@gahr.ch,gahr,preferred,Pietro Cerutti,gahr@gahr.ch
 neomutt,gahr@gahr.ch,gahr,secondary,Pietro Ceruti,gahr@gahr.ch
 neomutt,gahr@gahr.ch,gahr,secondary,Pietro Cerutti (@gahr),gahr@gahr.ch
+neomutt,garga@FreeBSD.org,rbgarga,preferred,Renato Botelho,garga@FreeBSD.org
 neomutt,gerrit@macclub-os.de,kbcb,preferred,Gerrit Rüsing,gerrit@macclub-os.de
 neomutt,gerrit@macclub-os.de,kbcb,secondary,kbcb,gerrit@macclub-os.de
 neomutt,gerrit@macclub-os.de,kbcb,secondary,Gerrit,gerrit@macclub-os.de
